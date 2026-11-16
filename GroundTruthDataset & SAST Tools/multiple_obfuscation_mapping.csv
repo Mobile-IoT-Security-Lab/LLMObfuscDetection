@@ -99,3 +99,4 @@ tech.mmarca.openvitals_1070304497_src.apk,MethodRename,ClassRename,Reorder,Metho
 ua.com.radiokot.photoprism_71_src.apk,ArithmeticBranch,Goto,ClassRename,ArithmeticBranch + Goto + ClassRename
 website.leifs.delta.foss_219004_src.apk,CallIndirection,Goto,ClassRename,CallIndirection + Goto + ClassRename
 xyz.metiq_36_src.apk,CallIndirection,ConstStringEncryption,FieldRename,CallIndirection + ConstStringEncryption + FieldRename
+
